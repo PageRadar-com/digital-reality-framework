@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this framework, please cite it as below."
+title: "Digital Reality Gap framework"
+type: generic
+authors:
+  - name: "PageRadar SEO Consultancy"
+    website: "https://pageradar.com/"
+  - family-names: "Ribeirinho"
+    given-names: "André"
+license: CC-BY-SA-4.0
+url: "https://digitalrealityscore.com/framework/"
+repository-code: "https://github.com/PageRadar-com/digital-reality-framework"
+keywords:
+  - digital reality gap
+  - generative engine optimization
+  - GEO
+  - AI visibility
+  - entity SEO
+  - brand representation
